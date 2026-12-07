@@ -1,0 +1,4 @@
+- [ ] Replace the home placeholder with the responsive passenger and staff dashboards.
+- [ ] Add sample transit data, occupancy helpers, Flask/ESP32 connection-ready types, and demo status controls.
+- [ ] Add tests for the requested occupancy calculation and crowd bands.
+- [ ] Verify desktop/mobile views, tests, and current preview diagnostics; commit the finished work.
